@@ -1,0 +1,13 @@
+{
+  "trigger": "minor",
+  "draft": [],
+  "entries": [
+    {
+      "version": "1.0.0",
+      "date": "2026-03-22",
+      "changes": [
+        "First version of Technosage Viewable Applications \u2014 the beginning of something great."
+      ]
+    }
+  ]
+}
